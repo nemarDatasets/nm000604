@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+MER	SEEG	uV	200.0	n/a	20000.0	n/a	left STN trajectory	good	n/a	single-microelectrode recording (MER) along the left STN trajectory, NeuroSet system; BIDS has no type for microelectrodes, SEEG is used; the release electrode label of each recording is in events.tsv

@@ -1,0 +1,23 @@
+{
+  "acquisition_system": {
+    "Description": "MER system (release subject_details_v2.csv)"
+  },
+  "dataset_version": {
+    "Description": "release version that first contained the patient (1.0.0 or 2.0.0)"
+  },
+  "sex": {
+    "Description": "release column 'gender'",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "age",
+    "Units": "year"
+  },
+  "disease_duration": {
+    "Description": "time since Parkinson's disease diagnosis",
+    "Units": "year"
+  }
+}

@@ -1,0 +1,10 @@
+patient,side,electrode,depth,length,class
+P002,LEFT,Electrode1,-8000,95631,0
+P002,LEFT,Electrode1,-6000,121986,0
+P002,LEFT,Electrode1,-5000,95631,0
+P002,LEFT,Electrode1,-4500,106926,0
+P002,LEFT,Electrode1,-3000,216111,1
+P002,LEFT,Electrode1,1000,169425,1
+P002,LEFT,Electrode1,2000,134034,1
+P002,LEFT,Electrode1,3000,129516,1
+P002,LEFT,Electrode1,4000,27108,0

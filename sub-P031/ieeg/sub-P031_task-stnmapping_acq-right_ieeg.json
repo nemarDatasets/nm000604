@@ -1,0 +1,22 @@
+{
+  "TaskName": "stnmapping",
+  "TaskDescription": "Intraoperative microelectrode recording (MER) for subthalamic nucleus (STN) targeting during DBS surgery in Parkinson's disease; one recording per depth along the trajectory, labelled inside/outside STN by the authors.",
+  "SamplingFrequency": 12000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "HighpassFilter": {
+      "CutoffFrequency": 100.0,
+      "Description": "high-pass during acquisition (release README)"
+    }
+  },
+  "Manufacturer": "Alpha Omega Engineering (AlphaMap)",
+  "iEEGReference": "n/a",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "intraoperative microelectrode trajectory to the subthalamic nucleus",
+  "SEEGChannelCount": 1,
+  "ECOGChannelCount": 0,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 103.776,
+  "InstitutionName": "University of Turin, Stereotactic and Functional Neurosurgery Unit"
+}

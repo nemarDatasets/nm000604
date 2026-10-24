@@ -1,0 +1,11 @@
+patient;side;electrode;depth;length;class
+P26;LEFT;Electrode1;-8000;379600;0
+P26;LEFT;Electrode1;-6000;358800;0
+P26;LEFT;Electrode1;-4000;1300000;1
+P26;LEFT;Electrode1;-3000;1165200;1
+P26;LEFT;Electrode1;-2000;1141200;1
+P26;LEFT;Electrode1;-1000;1271200;1
+P26;LEFT;Electrode1;0;381200;0
+P26;LEFT;Electrode1;1000;330000;0
+P26;LEFT;Electrode1;2000;350800;0
+P26;LEFT;Electrode1;3000;390000;0

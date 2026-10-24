@@ -1,0 +1,22 @@
+{
+  "release_row": {
+    "Description": "row of the release .npz/.csv (1-based)"
+  },
+  "electrode": {
+    "Description": "release electrode label"
+  },
+  "depth_um": {
+    "Description": "estimated distance from the surgical target",
+    "Units": "um"
+  },
+  "class": {
+    "Description": "authors' label",
+    "Levels": {
+      "0": "outside STN",
+      "1": "inside STN"
+    }
+  },
+  "class_label": {
+    "Description": "text of class"
+  }
+}

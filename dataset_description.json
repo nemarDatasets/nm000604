@@ -1,0 +1,32 @@
+{
+  "Name": "ML-STIM: intraoperative STN microelectrode recordings in Parkinson's disease (Sciscenti et al.; Zenodo 14894225 v2.0.0) - private NEMAR copy",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Fabrizio Sciscenti",
+    "Valentina Agostini",
+    "Laura Rizzi",
+    "Michele Lanotte",
+    "Marco Ghislieri"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23259894 (ML-STIM v2.0.0) and Sciscenti F, Agostini V, Rizzi L, Lanotte M, Ghislieri M (2025) ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping. Journal of Neural Engineering, doi:10.1088/1741-2552/adf579.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.23259894",
+    "https://doi.org/10.5281/zenodo.14894225",
+    "https://doi.org/10.1088/1741-2552/adf579"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.23259894",
+      "URL": "https://zenodo.org/records/23259894",
+      "Version": "2.0.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "dep1024b_conv.py",
+      "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."
+    }
+  ]
+}
