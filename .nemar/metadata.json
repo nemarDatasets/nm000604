@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
+  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MER) from 122 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with two systems (NeuroSet at 20 kHz and AlphaMap at 12 kHz) and include per-recording electrode depth relative to the estimated target and expert labels of inside versus outside the STN. The data support machine-learning approaches to STN intraoperative mapping.",
+  "methods_description": "MERs were recorded intraoperatively with NeuroStar NeuroSet (20 kHz, 200 Hz high-pass, 36 patients) and Alpha Omega AlphaMap (12 kHz, 100 Hz high-pass, 86 patients) systems. Signals are in microvolts. Each run concatenates the recordings of one hemisphere, trimmed to their stated length, with depth and class (inside or outside STN) in events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Fabrizio Sciscenti": {
       "orcid": "0009-0004-5370-9926",
@@ -43,6 +48,32 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "microelectrode recording"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "intraoperative mapping"
+    },
+    {
+      "term": "machine learning"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.23259894",
@@ -52,7 +83,7 @@
     {
       "identifier": "10.5281/zenodo.14894225",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     },
     {
       "identifier": "10.1088/1741-2552/adf579",
@@ -72,17 +103,14 @@
     {
       "identifier": "10.5281/zenodo.14894226",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "2.75 GB (397 files)"
   ],
@@ -90,38 +118,12 @@
     ".csv",
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MER) from patients with Parkinson's disease undergoing deep brain stimulation surgery. It includes 122 patients, 198 hemisphere runs, and 1925 recordings (about 12 hours of signal) acquired with two systems (NeuroSet/NeuroStar at 20 kHz and AlphaMap/Alpha Omega at 12 kHz). Each recording is annotated with electrode depth relative to the estimated target and an expert class label (inside or outside the STN), supporting machine learning approaches to intraoperative STN mapping.",
-  "methods_description": "MERs were recorded intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, using NeuroSet (20 kHz, 200 Hz high-pass, 36 patients) and AlphaMap (12 kHz, 100 Hz high-pass, 86 patients) systems. Signals are in microvolts. For each hemisphere, recordings were trimmed to stated length and concatenated into BrainVision float32 files, with per-recording depth and class in events.tsv.",
-  "keywords": [
-    {
-      "term": "microelectrode recording"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "intraoperative mapping"
-    },
-    {
-      "term": "machine learning"
-    }
-  ],
-  "source_hash": "fef18f5a772025aa42fc0be4d95f68284c8c54069a323a222dc6e2c1b4bc8b33"
+  "source_hash": "59f5bab52b0c8a3d789464755b344e8cde21e5738724113f2014d5da9a4e7d23"
 }
