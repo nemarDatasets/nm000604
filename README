@@ -25,3 +25,7 @@ Private NEMAR copy of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; con
 - `sourcedata/zenodo-23259894/`: the per-hemisphere metadata CSV files and subject_details_v2.csv as released (the release
   README_v2.txt / CHANGELOG.md are summarised above, not copied: they hold the authors' e-mail addresses). participants.tsv
   repeats sex, age and disease duration from subject_details_v2.csv.
+
+## Ethics
+
+Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579).

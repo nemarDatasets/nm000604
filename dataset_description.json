@@ -1,5 +1,5 @@
 {
-  "Name": "ML-STIM: intraoperative STN microelectrode recordings in Parkinson's disease (Sciscenti et al.; Zenodo 14894225 v2.0.0) - private NEMAR copy",
+  "Name": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -28,5 +28,9 @@
       "Name": "dep1024b_conv.py",
       "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579)."
   ]
 }

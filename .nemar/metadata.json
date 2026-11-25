@@ -75,7 +75,7 @@
       "relation_type": "References"
     }
   ],
-  "title": "ML-STIM: intraoperative STN microelectrode recordings in Parkinson's disease (Sciscenti et al.; Zenodo 14894225 v2.0.0) - private NEMAR copy",
+  "title": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
