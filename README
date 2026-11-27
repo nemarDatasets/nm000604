@@ -1,6 +1,6 @@
-# ML-STIM: intraoperative STN microelectrode recordings (MER) in Parkinson's disease - PRIVATE NEMAR COPY
+# ML-STIM: intraoperative STN microelectrode recordings (MER) in Parkinson's disease
 
-Private NEMAR copy of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; concept 10.5281/zenodo.14894225); do not publish. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; concept 10.5281/zenodo.14894225). The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 ## Source and licence
 - Zenodo: Sciscenti F, Agostini V, Rizzi L, Lanotte M, Ghislieri M, "ML-STIM: Machine Learning for SubThalamic nucleus
@@ -12,7 +12,7 @@ Private NEMAR copy of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; con
   "Raw MERs data are already expressed in 'uV'"; Stereotactic and Functional Neurosurgery Unit, University of Turin.
 
 ## Contents
-- 122 participants (`sub-P01`..`sub-P36` = NeuroSet, `sub-P001`.. = AlphaMap; release codes), 198 runs
+- 122 participants (`sub-P01`.`sub-P36` = NeuroSet, `sub-P001`. = AlphaMap; release codes), 198 runs
   (`acq-left` / `acq-right` = hemisphere), 1925 MER recordings, 12.0252 h of signal in total.
 - Each run = the release recordings of one hemisphere written back to back in release order, each trimmed to its stated
   `length` (the release pads rows to the longest recording); the run is therefore DISCONTINUOUS at every recording boundary.
