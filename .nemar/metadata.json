@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
-  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MER) from 122 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with two systems (NeuroSet at 20 kHz and AlphaMap at 12 kHz) and include per-recording electrode depth relative to the estimated target and expert labels of inside versus outside the STN. The data support machine-learning approaches to STN intraoperative mapping.",
-  "methods_description": "MERs were recorded intraoperatively with NeuroStar NeuroSet (20 kHz, 200 Hz high-pass, 36 patients) and Alpha Omega AlphaMap (12 kHz, 100 Hz high-pass, 86 patients) systems. Signals are in microvolts. Each run concatenates the recordings of one hemisphere, trimmed to their stated length, with depth and class (inside or outside STN) in events.tsv.",
+  "description": "This dataset provides intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 122 patients with Parkinson's disease undergoing deep brain stimulation surgery. Two cohorts are included, recorded with NeuroStar (NeuroSet, 36 patients, 20 kHz) and Alpha Omega (AlphaMap, 86 patients, 12 kHz) systems. Recordings are organized per hemisphere with electrode depth relative to the estimated target and expert labels indicating whether each recording lies inside or outside the STN, supporting machine learning for intraoperative STN mapping.",
+  "methods_description": "Microelectrode recordings were acquired intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin. NeuroSet data were sampled at 20 kHz with a 200 Hz high-pass filter, and AlphaMap data at 12 kHz with a 100 Hz high-pass filter. Signals are in microvolts. Per-hemisphere recordings were concatenated in release order into BrainVision float32 files, with per-recording depth and class (inside or outside STN) stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,14 +50,6 @@
   },
   "keywords": [
     {
-      "term": "microelectrode recording"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
@@ -66,6 +58,14 @@
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "microelectrode recordings"
     },
     {
       "term": "intraoperative mapping"
@@ -125,5 +125,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "59f5bab52b0c8a3d789464755b344e8cde21e5738724113f2014d5da9a4e7d23"
+  "source_hash": "a85b59400ff5fcac0ce5732fcc1527ef0b08689f0f1453d4505b63d070530bd5"
 }
