@@ -1,4 +1,4 @@
-# ML-STIM: intraoperative STN microelectrode recordings (MER) in Parkinson's disease
+# ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease
 
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; concept 10.5281/zenodo.14894225). The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
@@ -29,3 +29,11 @@ NEMAR BIDS release of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; con
 ## Ethics
 
 Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579).
+
+Scope of that citation: the cited ML-STIM paper identifies the 36-patient NeuroSet cohort
+(`sub-P01`..`sub-P36` in this copy; Zenodo v1.0.0 = 10.5281/zenodo.14894226). This copy is
+Zenodo v2.0.0 (record 10.5281/zenodo.23259894, CC-BY-4.0), which adds the separately acquired
+86-patient AlphaMap cohort (`sub-P001`.. in this copy; see Contents). The AlphaMap recordings
+are included on the basis of the authors' own open CC-BY-4.0 release of the combined v2 record;
+no separate ethics approval statement for the AlphaMap cohort was found in the Zenodo record
+metadata or in the cited paper (searched 2026-11-30), and none is claimed here.

@@ -1,2 +1,7 @@
+1.0.2 2026-11-30
+  - README and dataset_description.json: scoped the ethics citation to the 36-patient NeuroSet cohort it identifies, and documented the basis and limits for the 86-patient AlphaMap cohort added in Zenodo v2 (authors' CC-BY-4.0 release; no separate approval statement found).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
