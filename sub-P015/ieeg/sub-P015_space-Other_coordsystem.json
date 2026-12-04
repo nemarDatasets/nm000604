@@ -1,5 +1,0 @@
-{
-  "iEEGCoordinateSystem": "Other",
-  "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "No coordinates are released; one microelectrode per hemisphere trajectory (depth of each recording relative to the estimated target in events.tsv)."
-}

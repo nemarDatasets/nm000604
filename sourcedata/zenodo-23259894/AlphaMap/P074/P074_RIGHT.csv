@@ -1,9 +1,0 @@
-patient,side,electrode,depth,length,class
-P074,RIGHT,Electrode1,-8000,92496,0
-P074,RIGHT,Electrode1,-6000,69184,0
-P074,RIGHT,Electrode1,-4000,157168,0
-P074,RIGHT,Electrode1,-2000,366976,1
-P074,RIGHT,Electrode1,-0,80464,1
-P074,RIGHT,Electrode1,1000,75200,1
-P074,RIGHT,Electrode1,2000,52640,0
-P074,RIGHT,Electrode1,3500,355696,0

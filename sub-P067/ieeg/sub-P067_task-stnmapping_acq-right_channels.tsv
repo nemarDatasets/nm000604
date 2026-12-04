@@ -1,2 +1,0 @@
-name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-MER	SEEG	uV	100.0	n/a	12000.0	n/a	right STN trajectory	good	n/a	single-microelectrode recording (MER) along the right STN trajectory, AlphaMap system; BIDS has no type for microelectrodes, SEEG is used; the release electrode label of each recording is in events.tsv

@@ -1,3 +1,0 @@
-onset	duration	trial_type	release_row	electrode	depth_um	class	class_label
-0.0	1.6315	mer_recording	1	Electrode1	400	0	outside STN
-1.6315	5.83575	mer_recording	2	Electrode1	600	1	inside STN

@@ -1,0 +1,7 @@
+# sourcedata of this NEMAR copy
+
+## zenodo-23259894/: NeuroSet cohort metadata CSVs from Zenodo v2.0.0 (CC-BY-4.0)
+
+- Source: Zenodo record `10.5281/zenodo.23259894` (ML-STIM v2.0.0; concept `10.5281/zenodo.14894225`; v1.0.0 `10.5281/zenodo.14894226` = NeuroSet cohort, unchanged in v2.0.0).
+- Contents retained in v1.0.3: `NeuroSet/P01`..`P36` per-hemisphere metadata CSV files and `subject_details_v2.csv` filtered to the 36 NeuroSet subjects.
+- Removed in v1.0.3 per NEMAR publication review: the 86-patient `AlphaMap/` cohort (`sub-P001`..`sub-P088` BIDS directories, `sourcedata/zenodo-23259894/AlphaMap/`, and AlphaMap rows in `participants.tsv` and `subject_details_v2.csv`) because the cited ethics approval (`doi:10.1088/1741-2552/adf579`) identifies only the 36-patient NeuroSet cohort.
