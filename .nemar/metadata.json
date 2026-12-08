@@ -6,6 +6,27 @@
   "methods_description": "Microelectrode recordings were acquired intraoperatively during DBS surgery at 20 kHz (NeuroStar, high-pass 200 Hz) and expressed in microvolts. Recordings from each hemisphere are concatenated per run and trimmed to their stated length, and events.tsv lists the depth relative to the estimated target and the in-STN/out-of-STN class for each recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "2.8 GB (398 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "4b01280d204eb346c3f1ec8f1d6a17f1c5f2643ed859462abf862607a9240526",
   "authors": {
     "Fabrizio Sciscenti": {
       "orcid": "0009-0004-5370-9926",
@@ -108,26 +129,5 @@
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "2.75 GB (398 files)"
-  ],
-  "formats": [
-    ".csv",
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "4b01280d204eb346c3f1ec8f1d6a17f1c5f2643ed859462abf862607a9240526"
+  ]
 }
