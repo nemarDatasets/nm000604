@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
-  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired at 20 kHz, are expressed in microvolts, and are annotated per recording with depth relative to the estimated target and a class label (inside or outside the STN). It supports the development of machine learning methods for intraoperative STN mapping and is a BIDS iEEG conversion of the ML-STIM Zenodo release.",
-  "methods_description": "Microelectrode recordings were acquired intraoperatively with a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter during DBS surgery. Recordings from each hemisphere were concatenated per run in release order and trimmed to their stated lengths. Each recording is annotated with electrode label, depth relative to the estimated target, and an STN inside/outside class.",
+  "description": "Intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery, sampled at 20 kHz with a NeuroStar system. Recordings are annotated per electrode depth relative to the estimated target and by class (inside or outside the STN), to support machine-learning-based intraoperative STN mapping. This is a signal-identical BIDS iEEG conversion of the NeuroSet cohort from the ML-STIM Zenodo release.",
+  "methods_description": "Microelectrode recordings were acquired intraoperatively during DBS surgery at 20 kHz (NeuroStar, high-pass 200 Hz) and expressed in microvolts. Recordings from each hemisphere are concatenated per run and trimmed to their stated length, and events.tsv lists the depth relative to the estimated target and the in-STN/out-of-STN class for each recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -55,14 +55,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
       "term": "Subthalamic Nucleus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "microelectrode recordings"
