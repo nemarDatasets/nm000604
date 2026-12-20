@@ -1,7 +1,10 @@
+1.0.6	2026-12-20
+	- Documented all 61 files in sourcedata/ in README.md, removed unrelated dataset modes from code/convert_mlstim_bids.py and aligned its dataset Name string with dataset_description.json.
+
 1.0.5	2026-12-20
 	- Aligned dataset Name and README H1 with upstream Zenodo title, renamed conversion scripts to neutral names (convert_mlstim_bids.py, bids_io_common.py), replaced environment paths with configurable placeholders, and added official CC-BY-4.0 LICENSE file.
 
-1.0.4 2026-12-04
+1.0.4	2026-12-04
   - added README citation section.
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
@@ -9,14 +12,14 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-04
+1.0.3	2026-12-04
   - Removed the 86 AlphaMap participants (sub-P001..sub-P088), sourcedata/zenodo-23259894/AlphaMap/, and AlphaMap rows from participants.tsv and subject_details_v2.csv so only the 36 ethics-covered NeuroSet participants (sub-P01..sub-P36, 59 runs, 688 MER recordings, 7.6087 h) remain, as requested by NEMAR review.
   - Updated README, dataset_description.json (bare SourceDatasets DOI, NeuroSet EthicsApprovals), and added sourcedata/README; Version set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-30
+1.0.2	2026-11-30
   - README and dataset_description.json: scoped the ethics citation to the 36-patient NeuroSet cohort it identifies, and documented the basis and limits for the 86-patient AlphaMap cohort added in Zenodo v2 (authors' CC-BY-4.0 release; no separate approval statement found).
   - No data file changed.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.

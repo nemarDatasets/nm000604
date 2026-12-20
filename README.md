@@ -43,3 +43,10 @@ Converted to BIDS iEEG (`DatasetType`: `raw`) using convert_mlstim_bids.py witho
 ## At a glance
 
 - 36 participant(s); 59 iEEG recording(s); task(s): stnmapping; device (sidecar): NeuroStar (NeuroSet); sampling 20000.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Source Data (`sourcedata/`)
+
+The `sourcedata/` directory contains 61 files from the Zenodo v2.0.0 release (NeuroSet cohort retained here):
+- `sourcedata/README`: description of provenance and NeuroSet retention scope
+- `sourcedata/zenodo-23259894/subject_details_v2.csv`: cohort demographic table filtered to the 36 NeuroSet patients (`P01`–`P36`)
+- `sourcedata/zenodo-23259894/NeuroSet/P01/`..`P36/` (59 `.csv` files, one per patient-hemisphere `*_LEFT.csv` / `*_RIGHT.csv`): per-recording depth, electrode label, length, and target classification metadata tables corresponding to the 59 BIDS iEEG recordings
