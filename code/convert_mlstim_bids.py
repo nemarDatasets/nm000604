@@ -1,23 +1,16 @@
-"""dep1024b (REVIEW-114 tier 1 wave, subagent 9c9d86d8; Bruno 22 Oct 13:36 CEST "push everything to nemar private ASAP",
-23 Oct 18:23 CEST "private, and yes preprocessed... if we have raw", 18:42 "epoch data can count! if there is timeseries, count!!!"):
-human iEEG time-series releases -> PRIVATE, never-published BIDS-iEEG trees. Helpers copied from dep1023e_conv.py.
+"""BIDS-iEEG conversion script for ML-STIM (Zenodo 23259894, NeuroSet cohort).
 
-Modes (one per release; see each function's docstring):
-  bnd : figshare 4766608 (Bandt et al. 2017 PLoS One, intraoperative ECoG in high-grade glioma; BCI2000 exports, 6 patients)
-  mls : Zenodo 14894225 -> v2 23259894 (ML-STIM, STN microelectrode recordings, NeuroSet + AlphaMap cohorts)
-  jaq : OSF jaq8e (SEEG speech-envelope tracking, preprocessed per-subject signals; CC-BY-4.0 per OSF licence)
-Every run is read back (raw bytes and MNE) and compared with the release values.
-Usage: python dep1024b_conv.py <mode> <out_tree>     Prints CONVERT_DONE when every run reads back exactly.
+Usage: python convert_mlstim_bids.py mls <out_tree>
 """
 import glob, hashlib, json, os, re, shutil, sys, zipfile
 
 import numpy as np
 import scipy.io as sio
 
-R = "<DATA_ROOT>"
-W = f"{R}/work/dep1024b"
-sys.path.insert(0, f"{R}/harness")
-from b3w3_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, sha256_file  # noqa: E402
+R = os.environ.get("DATA_ROOT", "<PATH_TO_DATA>")
+W = os.environ.get("WORK_DIR", "<PATH_TO_WORK>")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bids_io_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, sha256_file  # noqa: E402
 import mne  # noqa: E402
 
 mne.set_log_level("ERROR")
@@ -206,7 +199,7 @@ def bnd():
         sub = f"sub-{pt}"
         D = os.path.join(OUT, sub, "ieeg"); os.makedirs(D, exist_ok=True)
         stem = f"{sub}_task-rest_ieeg"
-        rt, ninex, mok = write_run(D, stem, X, fs, names, comment=f"dep1024b_conv.py: figshare 4766608 S{2 * k + 1} File.mat (Patient{pt}data) signals, float32 exact")
+        rt, ninex, mok = write_run(D, stem, X, fs, names, comment=f"convert_mlstim_bids.py: figshare 4766608 S{2 * k + 1} File.mat (Patient{pt}data) signals, float32 exact")
         flt = {f: (par[f]["Value"] if isinstance(par.get(f), dict) else None) for f in ("FilterEnabled", "FilterHighPass", "FilterLowPass", "FilterModelOrder", "FilterType", "NotchEnabled", "NotchHighPass", "NotchLowPass", "CommonReference", "CommonGround", "SignalType", "AcquisitionMode")}
         wtsv(os.path.join(D, stem.replace("_ieeg", "_channels") + ".tsv"), COLS,
              [[n, "ECOG", "n/a", "n/a", "n/a", fs, "n/a", "grid", "good", "n/a", f"release column {i + 1} of `signals` (BCI2000 gain {gains[i] if i < len(gains) else gains[0]}, offset {offs[i] if i < len(offs) else offs[0]})"] for i, n in enumerate(names)])
@@ -240,7 +233,7 @@ def bnd():
         "ReferencesAndLinks": ["https://doi.org/10.1371/journal.pone.0173448", "https://doi.org/10.6084/m9.figshare.4766608"],
         "EthicsApprovals": ["Human Research and Protection Organization at Washington University School of Medicine (Bandt et al. 2017)"],
         "SourceDatasets": [{"DOI": "doi:10.6084/m9.figshare.4766608", "URL": "https://figshare.com/articles/dataset/4766608"}],
-        "GeneratedBy": [{"Name": "dep1024b_conv.py", "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."}]})
+        "GeneratedBy": [{"Name": "convert_mlstim_bids.py", "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."}]})
     open(os.path.join(OUT, "README"), "w").write(f"""# Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017) - PRIVATE NEMAR COPY
 
 {priv}
@@ -327,7 +320,7 @@ def mls():
                 D = os.path.join(OUT, sub, "ieeg"); os.makedirs(D, exist_ok=True)
                 stem = f"{sub}_task-stnmapping_acq-{side.lower()}_ieeg"
                 rt, ninex, mok = write_run(D, stem, X if X.dtype == np.float32 else X.astype(np.float64), fs, ["MER"],
-                                           comment=f"dep1024b_conv.py: Zenodo 23259894 {system}/{pt}/{os.path.basename(npz)}: {len(rows)} recordings back to back (row[:length], release order), uV", units=["uV"])
+                                           comment=f"convert_mlstim_bids.py: Zenodo 23259894 {system}/{pt}/{os.path.basename(npz)}: {len(rows)} recordings back to back (row[:length], release order), uV", units=["uV"])
                 ev = []; on = 0
                 for i, r in enumerate(rows):
                     if i not in keep: continue
@@ -387,7 +380,7 @@ def mls():
         "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23259894 (ML-STIM v2.0.0) and Sciscenti F, Agostini V, Rizzi L, Lanotte M, Ghislieri M (2025) ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping. Journal of Neural Engineering, doi:10.1088/1741-2552/adf579.",
         "ReferencesAndLinks": ["https://doi.org/10.5281/zenodo.23259894", "https://doi.org/10.5281/zenodo.14894225", "https://doi.org/10.1088/1741-2552/adf579"],
         "SourceDatasets": [{"DOI": "doi:10.5281/zenodo.23259894", "URL": "https://zenodo.org/records/23259894", "Version": "2.0.0"}],
-        "GeneratedBy": [{"Name": "dep1024b_conv.py", "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."}]})
+        "GeneratedBy": [{"Name": "convert_mlstim_bids.py", "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."}]})
     open(os.path.join(OUT, "README"), "w").write(f"""# ML-STIM: intraoperative STN microelectrode recordings (MER) in Parkinson's disease - PRIVATE NEMAR COPY
 
 {priv}
@@ -477,7 +470,7 @@ def jaq():
         sub = f"sub-{i:02d}"
         D = os.path.join(OUT, sub, "ieeg"); os.makedirs(D, exist_ok=True)
         stem = f"{sub}_task-speech_ieeg"
-        rt, ninex, mok = write_run(D, stem, X, fs, names, comment=f"dep1024b_conv.py: OSF jaq8e TMP-sub{i}_pre(+_cut).mat data_pre + ENV_low-fullwave ENV, float32")
+        rt, ninex, mok = write_run(D, stem, X, fs, names, comment=f"convert_mlstim_bids.py: OSF jaq8e TMP-sub{i}_pre(+_cut).mat data_pre + ENV_low-fullwave ENV, float32")
         crow = []
         for k, n in enumerate(names):
             if n == "ENV":
@@ -546,7 +539,7 @@ def jaq():
         "ReferencesAndLinks": ["https://osf.io/jaq8e/", "https://doi.org/10.1016/j.cortex.2025.02.015"],
         "SourceDatasets": [{"URL": "https://osf.io/jaq8e/"}],
         "GeneratedBy": [{"Name": "Authors' preprocessing (OSF jaq8e 'PreprocessedSEEG')", "Description": "Preprocessed SEEG at 128 Hz, 8 speech trials concatenated; contacts with/without epileptic spikes in separate files."},
-                        {"Name": "dep1024b_conv.py", "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope); release MATs in sourcedata (header day 01). Code in code/."}]})
+                        {"Name": "convert_mlstim_bids.py", "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope); release MATs in sourcedata (header day 01). Code in code/."}]})
     nmatch = sum(1 for k in QC if QC[k]["names_from_table"])
     open(os.path.join(OUT, "README"), "w").write(f"""# Speech-envelope tracking SEEG, preprocessed (OSF jaq8e) - PRIVATE NEMAR COPY, DERIVATIVE
 
@@ -584,7 +577,7 @@ if __name__ == "__main__":
     fn = {"bnd": bnd, "mls": mls, "jaq": jaq}[MODE]
     recs, subs, hrs, src_ok, extra = fn()
     os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-    for f in (os.path.abspath(__file__), f"{R}/harness/b3w3_common.py"):
+    for f in (os.path.abspath(__file__), os.path.join(os.path.dirname(os.path.abspath(__file__)), "bids_io_common.py")):
         shutil.copy(f, os.path.join(OUT, "code", os.path.basename(f)))
     json.dump(recs, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=0, default=str)
     json.dump(QD, open(os.path.join(OUT, "code", "precision_report.json"), "w"), indent=0, default=str)

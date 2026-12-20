@@ -33,7 +33,7 @@ Scope of that citation: the cited ML-STIM paper identifies the 36-patient NeuroS
 
 ## Conversion
 
-Converted to BIDS iEEG (`DatasetType`: `raw`) using dep1024b_conv.py without altering the underlying signal values. Sidecar sampling frequency: 20000.0 Hz.
+Converted to BIDS iEEG (`DatasetType`: `raw`) using convert_mlstim_bids.py without altering the underlying signal values. Sidecar sampling frequency: 20000.0 Hz.
 
 ## Licence and ethics status (2026-12-04)
 

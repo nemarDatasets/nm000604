@@ -25,11 +25,11 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "dep1024b_conv.py",
+      "Name": "convert_mlstim_bids.py",
       "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "EthicsApprovals": [
     "Ethics Committee of A.O.U. Citt\u00e0 della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579; covers the 36-patient NeuroSet cohort retained in this copy)."
   ]
