@@ -1,5 +1,5 @@
 {
-  "Name": "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease",
+  "Name": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -31,6 +31,6 @@
   ],
   "Version": "1.0.4",
   "EthicsApprovals": [
-    "Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579; covers the 36-patient NeuroSet cohort retained in this copy)."
+    "Ethics Committee of A.O.U. Citt\u00e0 della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579; covers the 36-patient NeuroSet cohort retained in this copy)."
   ]
 }
