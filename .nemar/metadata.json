@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "This dataset contains intraoperative microelectrode recordings (MERs) from the subthalamic nucleus of 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired at 20 kHz and are annotated per recording with electrode depth relative to the estimated target and a class label (inside or outside the STN). It is intended for developing machine learning methods for intraoperative STN mapping and is a BIDS iEEG conversion of the NeuroSet cohort from the ML-STIM Zenodo release.",
-  "methods_description": "MERs were recorded intraoperatively with the NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter, with values in microvolts. For each patient and hemisphere, the recordings were concatenated in release order and trimmed to their stated lengths. Per-recording depth, electrode label and inside/outside-STN class are given in events.tsv.",
+  "description": "Intraoperative microelectrode recordings (MERs) from the subthalamic nucleus (STN) of patients with Parkinson's disease undergoing deep brain stimulation surgery. The BIDS iEEG release contains 36 patients (the NeuroSet cohort) with 688 recordings sampled at 20 kHz, about 7.6 hours of signal. Each recording is annotated with its depth relative to the estimated target and a label for inside or outside the STN, supporting machine-learning approaches to STN mapping.",
+  "methods_description": "Microelectrode recordings were acquired intraoperatively with the NeuroStar system at 20 kHz (high-pass 200 Hz) during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin. Recordings are given in microvolts. For each hemisphere, the recordings are concatenated into one BrainVision float32 run, with per-recording depth and class stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,17 +50,6 @@
   },
   "keywords": [
     {
-      "term": "intraoperative microelectrode recording"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
@@ -71,7 +60,21 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "microelectrode recordings"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "machine learning"
+    },
+    {
+      "term": "intraoperative mapping"
     }
   ],
   "related_identifiers": [
@@ -126,5 +129,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6c16df6a26d23b22189faeef11ef7c2a8262f5b955a9aef2887071e96da2b270"
+  "source_hash": "1e5a533b024fef1801ba8949e66afd62dcdac3a6a603dc01aec711e18306ea37"
 }
