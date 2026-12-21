@@ -1,3 +1,6 @@
+1.0.10	2026-12-21
+	- Removed tracked bytecode file code/__pycache__/convert_mlstim_bids.cpython-312.pyc, added __pycache__/ and *.pyc to .gitignore, neutralized scheduler metadata string in derivatives/neuralreport/summary.json, and verified n_mer_recordings=688 in code/summary.json; bumped Version to 1.0.10.
+
 1.0.9	2026-12-21
 	- Set n_mer_recordings to 688 in code/summary.json matching the 688 MER events across 59 runs on disk.
 
