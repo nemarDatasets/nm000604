@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "Intraoperative microelectrode recordings (MERs) from the subthalamic nucleus (STN) of 36 patients with Parkinson's disease undergoing deep brain stimulation surgery, acquired with a NeuroStar system at 20 kHz. The dataset comprises 59 hemisphere-level iEEG runs containing 688 recordings, with per-recording electrode depth relative to the estimated target and expert class labels (inside or outside STN). It supports machine-learning approaches to intraoperative STN mapping and is a BIDS conversion of the ML-STIM Zenodo release.",
-  "methods_description": "MERs were recorded intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, using a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter. Signals are expressed in microvolts. Each run concatenates the recordings of one hemisphere, trimmed to their stated lengths, with depth and class annotations in events.tsv.",
+  "description": "This dataset provides intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired at 20 kHz with a NeuroStar system and are annotated per recording with electrode label, depth relative to the estimated target, and a class label (inside or outside the STN). It supports machine-learning approaches to STN intraoperative mapping and is a signal-identical BIDS iEEG conversion of the ML-STIM Zenodo release v2.0.0.",
+  "methods_description": "Intraoperative microelectrode recordings were collected during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, using a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter. Values are in microvolts. Each run concatenates the recordings of one hemisphere, trimmed to their stated length, with per-recording depth and STN class given in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,6 +72,9 @@
     },
     {
       "term": "machine learning"
+    },
+    {
+      "term": "intraoperative mapping"
     }
   ],
   "related_identifiers": [
@@ -126,5 +129,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "61f0315d8de6087cfade1462595094cc6eb89bbd901f450b164cd7f1d44c0354"
+  "source_hash": "3c32794c0eef43e45803a822c4b2fa1bf6f251e39d193166a85f314dda587830"
 }
