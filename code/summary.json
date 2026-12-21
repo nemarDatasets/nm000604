@@ -44,7 +44,7 @@
  "rt_all": true,
  "sourcedata_identical_after_header": true,
  "max_rel_err_f32": 0.0,
- "n_mer_recordings": 0,
+ "n_mer_recordings": 688,
  "rows_with_zero_length": [
   {
    "file": "NeuroSet/P12/P12_RIGHT.npz",
