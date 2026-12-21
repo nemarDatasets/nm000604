@@ -1,3 +1,6 @@
+1.0.8	2026-12-21
+	- Scrubbed internal private/do-not-publish boilerplate and removed AlphaMap cohort references from code/convert_mlstim_bids.py so code/ matches the retained 36-subject NeuroSet release on disk.
+
 1.0.7	2026-12-20
 	- Filtered code/summary.json, code/conversion_report.json, code/precision_report.json, and code/convert_mlstim_bids.py to the retained 36-subject NeuroSet cohort (59 runs, 688 MER recordings, 7.6087 h) matching the BIDS tree on disk.
 

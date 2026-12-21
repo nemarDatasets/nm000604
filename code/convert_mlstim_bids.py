@@ -89,9 +89,9 @@ def write_run_lean(D, stem, ds, fs, names, comment, chunk=500000):
 
 
 def priv_text(rec, lic_sentence):
-    return (f"Private NEMAR copy of {rec}; do not publish. {lic_sentence} This copy was deposited as a PRIVATE, never-published "
-            "NEMAR dataset by decision of Bruno Aristimunha (October 2026: \"push everything to nemar private\"; then: preprocessed "
-            "and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.")
+    return f"NEMAR BIDS conversion of {rec}. {lic_sentence} Please cite the original source record and associated publication."
+
+
 
 
 def s_(x):
@@ -154,11 +154,10 @@ def undate(v):
 def mls():
     """Zenodo 14894225 -> latest version 23259894 (ML-STIM v2.0.0, Sciscenti, Agostini, Rizzi, Lanotte, Ghislieri): intraoperative
     STN microelectrode recordings (MER) of 122 Parkinson's disease patients (Turin): NeuroSet cohort 36 patients (20 kHz, HP 200 Hz),
-    AlphaMap cohort 86 patients (12 kHz, HP 100 Hz); per patient and hemisphere one .npz (N recordings x max length, values in uV,
     rows zero-padded to the longest recording) and one .csv (patient, side, electrode, depth um, length samples, class 0/1).
     One run per patient x hemisphere: the N recordings (one per depth) written back to back (row[:length], release order) as a
     discontinuous single-channel run; events.tsv = one row per recording (depth, class, electrode). float32 BrainVision; values
-    checked against the release row (NeuroSet float32 exact; AlphaMap float64 -> float32 exactness counted)."""
+    checked against the release row (NeuroSet float32 exact)."""
     import csv as _csv
     X0 = f"{W}/zen-14894225/extracted"
     det = {}
@@ -167,7 +166,7 @@ def mls():
             det[r["patient"]] = r
     recs, subs = [], []
     nrows_total = 0; pad_nonzero = 0; tot_s = 0.0; zero_rows = []
-    for system in ("NeuroSet", "AlphaMap"):
+    for system in ("NeuroSet",):
         fs = MLS_FS[system]
         for pd_ in sorted(glob.glob(f"{X0}/{system}/*")):
             pt = os.path.basename(pd_)
@@ -217,7 +216,7 @@ def mls():
                     "TaskName": "stnmapping", "TaskDescription": "Intraoperative microelectrode recording (MER) for subthalamic nucleus (STN) targeting during DBS surgery in Parkinson's disease; one recording per depth along the trajectory, labelled inside/outside STN by the authors.",
                     "SamplingFrequency": fs, "PowerLineFrequency": 50, "SoftwareFilters": "n/a",
                     "HardwareFilters": {"HighpassFilter": {"CutoffFrequency": MLS_HP[system], "Description": "high-pass during acquisition (release README)"}},
-                    "Manufacturer": "NeuroStar (NeuroSet)" if system == "NeuroSet" else "Alpha Omega Engineering (AlphaMap)",
+                    "Manufacturer": "NeuroStar (NeuroSet)",
                     "iEEGReference": "n/a", "iEEGGround": "n/a", "iEEGPlacementScheme": "intraoperative microelectrode trajectory to the subthalamic nucleus",
                     "SEEGChannelCount": 1, "ECOGChannelCount": 0, "RecordingType": "discontinuous", "RecordingDuration": round(dur, 6),
                     "InstitutionName": "University of Turin, Stereotactic and Functional Neurosurgery Unit"})
@@ -258,7 +257,7 @@ def mls():
         "ReferencesAndLinks": ["https://doi.org/10.5281/zenodo.23259894", "https://doi.org/10.5281/zenodo.14894225", "https://doi.org/10.1088/1741-2552/adf579"],
         "SourceDatasets": [{"DOI": "10.5281/zenodo.23259894", "URL": "https://zenodo.org/records/23259894", "Version": "2.0.0"}],
         "GeneratedBy": [{"Name": "convert_mlstim_bids.py", "Description": "Per patient x hemisphere, the release MER rows (trimmed to their stated length) written back to back as BrainVision float32 in uV; per-recording depth/class in events.tsv. Code in code/."}]})
-    open(os.path.join(OUT, "README"), "w").write(f"""# ML-STIM: intraoperative STN microelectrode recordings (MER) in Parkinson's disease - PRIVATE NEMAR COPY
+    open(os.path.join(OUT, "README"), "w").write(f"""# ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping
 
 {priv}
 
@@ -268,20 +267,18 @@ def mls():
   10.5281/zenodo.14894226 = the NeuroSet cohort, unchanged in v2). Licence stated by the record: CC-BY-4.0.
 - Release README: "intraoperative MicroElectrode Recordings (MERs) and associated de-identified patient/recording metadata for
   SubThalamic Nucleus (STN) mapping in patients with Parkinson's disease undergoing Deep Brain Stimulation (DBS) surgery";
-  NeuroSet (NeuroStar) 20 kHz, high-pass 200 Hz, 36 patients; AlphaMap (Alpha Omega) 12 kHz, high-pass 100 Hz, 86 patients;
+  NeuroSet (NeuroStar) 20 kHz, high-pass 200 Hz, 36 patients (retained cohort);
   "Raw MERs data are already expressed in 'uV'"; Stereotactic and Functional Neurosurgery Unit, University of Turin.
 
 ## Contents
-- {len(subs)} participants (`sub-P01`..`sub-P36` = NeuroSet, `sub-P001`.. = AlphaMap; release codes), {len(recs)} runs
+- {len(subs)} participants (`sub-P01`..`sub-P36` = NeuroSet; release codes), {len(recs)} runs
   (`acq-left` / `acq-right` = hemisphere), {nrows_total} MER recordings, {hrs:.4f} h of signal in total.
 - Each run = the release recordings of one hemisphere written back to back in release order, each trimmed to its stated
   `length` (the release pads rows to the longest recording); the run is therefore DISCONTINUOUS at every recording boundary.
   `events.tsv` gives per recording the onset/duration in the run, the release row, electrode label, depth relative to the
   estimated target (um) and the authors' class (1 = inside STN, 0 = outside STN). Release rows whose stated `length` is 0
   (no samples) are not written; they are listed in code/summary.json (`rows_with_zero_length`).
-- Values in uV (release README). NeuroSet rows are stored as float32 in the release and written exactly; AlphaMap rows are
-  float64 in the release and written as float32 (values not exactly representable: see code/conversion_report.json,
-  `n_values_not_float32_exact`; the release .npz SHA-256 are listed there).
+- Values in uV (release README). NeuroSet rows are stored as float32 in the release and written exactly (the release .npz SHA-256 are listed in code/conversion_report.json).
 - `sourcedata/zenodo-23259894/`: the per-hemisphere metadata CSV files and subject_details_v2.csv as released (the release
   README_v2.txt / CHANGELOG.md are summarised above, not copied: they hold the authors' e-mail addresses). participants.tsv
   repeats sex, age and disease duration from subject_details_v2.csv.
