@@ -1,3 +1,6 @@
+1.0.7	2026-12-20
+	- Filtered code/summary.json, code/conversion_report.json, code/precision_report.json, and code/convert_mlstim_bids.py to the retained 36-subject NeuroSet cohort (59 runs, 688 MER recordings, 7.6087 h) matching the BIDS tree on disk.
+
 1.0.6	2026-12-20
 	- Documented all 61 files in sourcedata/ in README.md, removed unrelated dataset modes from code/convert_mlstim_bids.py and aligned its dataset Name string with dataset_description.json.
 
