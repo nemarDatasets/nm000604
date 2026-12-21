@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "This dataset contains intraoperative microelectrode recordings (MERs) from the subthalamic nucleus (STN) of patients with Parkinson's disease undergoing deep brain stimulation surgery. It comprises 36 patients, 59 hemisphere-level iEEG runs and 688 recordings sampled at 20 kHz, with per-recording electrode depth relative to the estimated target and a class label (inside or outside the STN). It was released to support machine-learning-based intraoperative STN mapping. This is a signal-identical BIDS conversion of the NeuroSet cohort of the ML-STIM Zenodo release.",
-  "methods_description": "Intraoperative MERs were acquired with the NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter during DBS surgery, with values expressed in microvolts. Recordings from each hemisphere were concatenated in release order, trimmed to their stated lengths, and written as BrainVision float32 files. Depth and in/out-of-STN class are stored per recording in events.tsv.",
+  "description": "This dataset provides intraoperative microelectrode recordings (MERs) from the subthalamic nucleus (STN) of 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with a NeuroStar system at 20 kHz and are annotated with electrode depth relative to the estimated target and a class label (inside or outside the STN). The data support machine-learning approaches to intraoperative STN mapping and are a BIDS iEEG conversion of the Zenodo ML-STIM release.",
+  "methods_description": "MERs were recorded intraoperatively with a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter, in 36 patients undergoing DBS surgery. Each recording is labeled with electrode, depth relative to the estimated target, and an inside/outside STN class. Per-hemisphere recordings were concatenated into BIDS runs and trimmed to their stated lengths.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,7 +50,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "microelectrode recording"
@@ -121,10 +121,11 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c9fee9936d2c12ef62793ad37a8089311ec9bb74ab82805439f9a25a782f0f7f"
+  "source_hash": "4a61f1d70fb9f355307d545e2d4001ab67bef1c671db4447bebe9db1f933eca7"
 }
