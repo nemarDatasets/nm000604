@@ -25,7 +25,7 @@ Fabrizio Sciscenti, Valentina Agostini, Laura Rizzi, Michele Lanotte, Marco Ghis
 - 36 participants (`sub-P01`..`sub-P36` = NeuroSet cohort; release codes), 59 runs (`acq-left` / `acq-right` = hemisphere), 688 MER recordings, 7.6087 h of signal in total.
 - Each run = the release recordings of one hemisphere written back to back in release order, each trimmed to its stated `length` (the release pads rows to the longest recording); the run is therefore DISCONTINUOUS at every recording boundary. `events.tsv` gives per recording the onset/duration in the run, the release row, electrode label, depth relative to the estimated target (um) and the authors' class (1 = inside STN, 0 = outside STN). Release rows whose stated `length` is 0 (no samples) are not written; they are listed in `code/summary.json` (`rows_with_zero_length`).
 - Values in uV (release README). The retained NeuroSet rows are stored as float32 in the release and written exactly (`code/conversion_report.json` lists SHA-256 checksums for all release `.npz` files; conversion code in `code/` reflects the full v2.0.0 release while this deposit retains only the 36 NeuroSet patients).
-- `sourcedata/zenodo-23259894/`: the per-hemisphere `NeuroSet/` metadata CSV files and `subject_details_v2.csv` filtered to the 36 NeuroSet subjects (the release README_v2.txt / CHANGELOG.md are summarised above, not copied: they hold the authors' e-mail addresses). `participants.tsv` repeats sex, age and disease duration from `subject_details_v2.csv`. The 86-patient AlphaMap cohort from Zenodo v2.0.0 was removed in v1.0.3 (see `CHANGES`).
+- `participants.tsv` carries sex, age and disease duration for the 36 NeuroSet subjects. Original `sourcedata/` files were removed from this NEMAR copy on 2026-12-25. The 86-patient AlphaMap cohort from Zenodo v2.0.0 was removed in v1.0.3 (see `CHANGES`).
 
 ## Ethics
 
@@ -46,9 +46,6 @@ Converted to BIDS iEEG (`DatasetType`: `raw`) using convert_mlstim_bids.py witho
 
 - 36 participant(s); 59 iEEG recording(s); task(s): stnmapping; device (sidecar): NeuroStar (NeuroSet); sampling 20000.0 Hz (conversion is signal-identical; details in Conversion above).
 
-## Source Data (`sourcedata/`)
+## Source Data
 
-The `sourcedata/` directory contains 61 files from the Zenodo v2.0.0 release (NeuroSet cohort retained here):
-- `sourcedata/README`: description of provenance and NeuroSet retention scope
-- `sourcedata/zenodo-23259894/subject_details_v2.csv`: cohort demographic table filtered to the 36 NeuroSet patients (`P01`–`P36`)
-- `sourcedata/zenodo-23259894/NeuroSet/P01/`..`P36/` (59 `.csv` files, one per patient-hemisphere `*_LEFT.csv` / `*_RIGHT.csv`): per-recording depth, electrode label, length, and target classification metadata tables corresponding to the 59 BIDS iEEG recordings
+Original upstream source tables were removed from this NEMAR copy on 2026-12-25; no recording, channel, or event file changed.

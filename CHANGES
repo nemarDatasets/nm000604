@@ -1,3 +1,6 @@
+1.0.11	2026-12-25
+	- Removed dangling sourcedata/ path references from README.md and CHANGES following the 2026-12-25 sourcedata/ removal.
+
 1.0.10	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Removed tracked bytecode file code/__pycache__/convert_mlstim_bids.cpython-312.pyc, added __pycache__/ and *.pyc to .gitignore, neutralized scheduler metadata string in derivatives/neuralreport/summary.json, and verified n_mer_recordings=688 in code/summary.json; bumped Version to 1.0.10.
@@ -27,7 +30,7 @@
 
 1.0.3	2026-12-04
   - Removed the 86 AlphaMap participants (sub-P001..sub-P088), sourcedata/zenodo-23259894/AlphaMap/, and AlphaMap rows from participants.tsv and subject_details_v2.csv so only the 36 ethics-covered NeuroSet participants (sub-P01..sub-P36, 59 runs, 688 MER recordings, 7.6087 h) remain, as requested by NEMAR review.
-  - Updated README, dataset_description.json (bare SourceDatasets DOI, NeuroSet EthicsApprovals), and added sourcedata/README; Version set to 1.0.3 (was 1.0.2).
+  - Updated README, dataset_description.json (bare SourceDatasets DOI, NeuroSet EthicsApprovals), and added a sourcedata provenance note; Version set to 1.0.3 (was 1.0.2).
 
 1.0.2	2026-11-30
   - README and dataset_description.json: scoped the ethics citation to the 36-patient NeuroSet cohort it identifies, and documented the basis and limits for the 86-patient AlphaMap cohort added in Zenodo v2 (authors' CC-BY-4.0 release; no separate approval statement found).
