@@ -1,5 +1,7 @@
 # ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease. This deposit contains 36 participant(s); 59 iEEG recording(s); task(s): stnmapping. Source record: https://zenodo.org/records/23259894.
