@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "Intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 Parkinson's disease patients undergoing deep brain stimulation surgery, recorded at 20 kHz with a NeuroStar system. Each recording is annotated with electrode depth relative to the estimated target and a class label (inside or outside the STN), supporting machine-learning approaches to STN intraoperative mapping. This is a BIDS iEEG conversion of the NeuroSet cohort from the ML-STIM Zenodo release.",
-  "methods_description": "MERs were acquired intraoperatively during DBS surgery with a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter, and expressed in microvolts. Recordings from each hemisphere were concatenated into a single run, trimmed to their stated lengths, with per-recording depth and class given in events.tsv.",
+  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with a NeuroSet (NeuroStar) system at 20 kHz and are organized per hemisphere, with per-recording electrode depth relative to the estimated target and an expert class label (inside or outside the STN). It supports machine-learning approaches to intraoperative STN mapping and localization.",
+  "methods_description": "MERs were acquired intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, with a NeuroSet (NeuroStar) system at 20 kHz and a 200 Hz high-pass filter. Signals are in microvolts. Recordings from each hemisphere are concatenated in release order, trimmed to their stated lengths, and stored as BrainVision float32. Depth and class labels are stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -125,5 +125,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "733b995124a9c10ecafe425fc0400bbdc7d4f159084bc96aa4da7722c9fb955b"
+  "source_hash": "95fa981f287fb37f4c0d603f4e46982e9350e796b605498c78d02a08ab7edd4b"
 }
