@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "Intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. The dataset provides 59 per-hemisphere iEEG runs sampled at 20 kHz, with per-recording electrode depth relative to the estimated target and expert labels indicating whether each recording was inside or outside the STN. It is intended for developing machine learning methods for intraoperative STN mapping.",
-  "methods_description": "Microelectrode recordings were acquired intraoperatively with the NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter, in patients undergoing DBS surgery. Recordings from each hemisphere were trimmed to their stated length and concatenated in release order as BrainVision float32 data in microvolts. Events files give per-recording depth, electrode label and class (1 = inside STN, 0 = outside STN).",
+  "description": "Intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 Parkinson's disease patients undergoing deep brain stimulation surgery, recorded at 20 kHz with a NeuroStar system. Each recording is annotated with electrode depth relative to the estimated target and a class label (inside or outside the STN), supporting machine-learning approaches to STN intraoperative mapping. This is a BIDS iEEG conversion of the NeuroSet cohort from the ML-STIM Zenodo release.",
+  "methods_description": "MERs were acquired intraoperatively during DBS surgery with a NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter, and expressed in microvolts. Recordings from each hemisphere were concatenated into a single run, trimmed to their stated lengths, with per-recording depth and class given in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -125,5 +125,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d37806e9ad724f06655ac8ec3a5574f8107aad04fc75e07d4d931298775c7205"
+  "source_hash": "733b995124a9c10ecafe425fc0400bbdc7d4f159084bc96aa4da7722c9fb955b"
 }
