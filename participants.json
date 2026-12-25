@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
   "acquisition_system": {
     "Description": "MER system (release subject_details_v2.csv)"
   },

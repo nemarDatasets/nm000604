@@ -1,7 +1,5 @@
 # ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease. This deposit contains 36 participant(s); 59 iEEG recording(s); task(s): stnmapping. Source record: https://zenodo.org/records/23259894.
@@ -11,6 +9,10 @@ NEMAR BIDS release of Zenodo record 10.5281/zenodo.23259894 (ML-STIM v2.0.0; con
 ## Citation and contact
 
 Fabrizio Sciscenti, Valentina Agostini, Laura Rizzi, Michele Lanotte, Marco Ghislieri. "ML-STIM: intraoperative subthalamic nucleus microelectrode recordings in Parkinson's disease". https://zenodo.org/records/23259894. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+
+https://zenodo.org/records/23259894 (DOI 10.5281/zenodo.23259894, version 2.0.0)
 
 ## Source and licence
 - Zenodo: Sciscenti F, Agostini V, Rizzi L, Lanotte M, Ghislieri M, "ML-STIM: Machine Learning for SubThalamic nucleus
@@ -25,27 +27,16 @@ Fabrizio Sciscenti, Valentina Agostini, Laura Rizzi, Michele Lanotte, Marco Ghis
 - 36 participants (`sub-P01`..`sub-P36` = NeuroSet cohort; release codes), 59 runs (`acq-left` / `acq-right` = hemisphere), 688 MER recordings, 7.6087 h of signal in total.
 - Each run = the release recordings of one hemisphere written back to back in release order, each trimmed to its stated `length` (the release pads rows to the longest recording); the run is therefore DISCONTINUOUS at every recording boundary. `events.tsv` gives per recording the onset/duration in the run, the release row, electrode label, depth relative to the estimated target (um) and the authors' class (1 = inside STN, 0 = outside STN). Release rows whose stated `length` is 0 (no samples) are not written; they are listed in `code/summary.json` (`rows_with_zero_length`).
 - Values in uV (release README). The retained NeuroSet rows are stored as float32 in the release and written exactly (`code/conversion_report.json` lists SHA-256 checksums for all release `.npz` files; conversion code in `code/` reflects the full v2.0.0 release while this deposit retains only the 36 NeuroSet patients).
-- `participants.tsv` carries sex, age and disease duration for the 36 NeuroSet subjects. Original `sourcedata/` files were removed from this NEMAR copy on 2026-12-25. The 86-patient AlphaMap cohort from Zenodo v2.0.0 was removed in v1.0.3 (see `CHANGES`).
+- `participants.tsv` carries sex, age and disease duration for the 36 NeuroSet subjects. The 86-patient AlphaMap cohort from Zenodo v2.0.0 was removed in v1.0.3 (see `CHANGES`).
 
 ## Ethics
 
-Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579).
-
-Scope of that citation: the cited ML-STIM paper identifies the 36-patient NeuroSet cohort (`sub-P01`..`sub-P36` in this copy; Zenodo v1.0.0 = `10.5281/zenodo.14894226`, unchanged in Zenodo v2.0.0 = `10.5281/zenodo.23259894`, CC-BY-4.0). Only the 36 NeuroSet participants are included in this deposit; the 86 AlphaMap participants added in v2.0.0 were removed in v1.0.3.
+The ML-STIM paper (doi:10.1088/1741-2552/adf579) is cited as naming the Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino and written informed consent for the NeuroSet cohort. Its exact wording was not verified for this release, so `EthicsApprovals` is omitted.
 
 ## Conversion
 
 Converted to BIDS iEEG (`DatasetType`: `raw`) using convert_mlstim_bids.py without altering the underlying signal values. Sidecar sampling frequency: 20000.0 Hz.
 
-## Licence and ethics status (2026-12-04)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino; written informed consent (doi:10.1088/1741-2552/adf579; covers the 36-patient NeuroSet cohort retained in this copy).
-
-## At a glance
-
-- 36 participant(s); 59 iEEG recording(s); task(s): stnmapping; device (sidecar): NeuroStar (NeuroSet); sampling 20000.0 Hz (conversion is signal-identical; details in Conversion above).
-
 ## Source Data
 
-Original upstream source tables were removed from this NEMAR copy on 2026-12-25; no recording, channel, or event file changed.
+Original upstream source tables are not part of this NEMAR copy (no `sourcedata/` directory).
