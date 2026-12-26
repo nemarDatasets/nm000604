@@ -31,7 +31,9 @@ https://zenodo.org/records/23259894 (DOI 10.5281/zenodo.23259894, version 2.0.0)
 
 ## Ethics
 
-The ML-STIM paper (doi:10.1088/1741-2552/adf579) is cited as naming the Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino and written informed consent for the NeuroSet cohort. Its exact wording was not verified for this release, so `EthicsApprovals` is omitted.
+Quoted from the ML-STIM paper (Sciscenti et al. 2025, *Journal of Neural Engineering*, doi:10.1088/1741-2552/adf579), which describes the 36 patients of the NeuroSet cohort:
+
+> This study received approval from the Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino—A.O. Ordine Mauriziano—A.S.L. ‘Città di Torino’ (Approval No. 0092029, granted on 11 September 2018). In accordance with the Declaration of Helsinki, all participants provided written informed consent for the experimental procedure.
 
 ## Conversion
 
