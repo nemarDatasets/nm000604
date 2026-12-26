@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "This dataset contains intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with a NeuroSet (NeuroStar) system at 20 kHz and are organized per hemisphere, with per-recording electrode depth relative to the estimated target and an expert class label (inside or outside the STN). It supports machine-learning approaches to intraoperative STN mapping and localization.",
-  "methods_description": "MERs were acquired intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, with a NeuroSet (NeuroStar) system at 20 kHz and a 200 Hz high-pass filter. Signals are in microvolts. Recordings from each hemisphere are concatenated in release order, trimmed to their stated lengths, and stored as BrainVision float32. Depth and class labels are stored in events.tsv.",
+  "description": "This dataset contains intraoperative microelectrode recordings (MERs) from the subthalamic nucleus of 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired at 20 kHz with a NeuroStar (NeuroSet) system, and each recording carries its depth relative to the estimated target and a label for inside or outside the STN. The data support machine-learning approaches to intraoperative STN mapping and are provided as a BIDS iEEG conversion of the ML-STIM Zenodo release.",
+  "methods_description": "MERs were recorded intraoperatively during DBS surgery at the Stereotactic and Functional Neurosurgery Unit, University of Turin, with a NeuroStar system at 20 kHz and a 200 Hz high-pass filter. Signals are expressed in microvolts. For each hemisphere, the recordings were concatenated into one run in release order and trimmed to their stated lengths. Electrode label, depth relative to the estimated target, and class (inside or outside STN) are given per recording in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -112,7 +112,7 @@
     "ieeg"
   ],
   "sizes": [
-    "2.75 GB (398 files)"
+    "2.04 GB (119 files)"
   ],
   "formats": [
     ".eeg",
@@ -125,5 +125,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "95fa981f287fb37f4c0d603f4e46982e9350e796b605498c78d02a08ab7edd4b"
+  "source_hash": "4a1d5ccc365ebf60285e1107abae54c5fe754fb701b4d8b170a1240e8244e59f"
 }
