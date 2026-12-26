@@ -1,5 +1,5 @@
 1.0.12	2026-12-25
-	- Omitted the paraphrased EthicsApprovals text and reworded the Ethics disclosure; removed stale README sections; described participant_id.
+	- EthicsApprovals and the README Ethics section quote the approval and consent sentences of the ML-STIM paper (doi:10.1088/1741-2552/adf579); removed stale README sections; described participant_id.
 
 1.0.11	2026-12-25
 	- Removed dangling sourcedata/ path references from README.md and CHANGES following the 2026-12-25 sourcedata/ removal.
