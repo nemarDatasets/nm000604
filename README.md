@@ -26,7 +26,7 @@ https://zenodo.org/records/23259894 (DOI 10.5281/zenodo.23259894, version 2.0.0)
 ## Contents
 - 36 participants (`sub-P01`..`sub-P36` = NeuroSet cohort; release codes), 59 runs (`acq-left` / `acq-right` = hemisphere), 688 MER recordings, 7.6087 h of signal in total.
 - Each run = the release recordings of one hemisphere written back to back in release order, each trimmed to its stated `length` (the release pads rows to the longest recording); the run is therefore DISCONTINUOUS at every recording boundary. `events.tsv` gives per recording the onset/duration in the run, the release row, electrode label, depth relative to the estimated target (um) and the authors' class (1 = inside STN, 0 = outside STN). Release rows whose stated `length` is 0 (no samples) are not written; they are listed in `code/summary.json` (`rows_with_zero_length`).
-- Values in uV (release README). The retained NeuroSet rows are stored as float32 in the release and written exactly (`code/conversion_report.json` lists SHA-256 checksums for all release `.npz` files; conversion code in `code/` reflects the full v2.0.0 release while this deposit retains only the 36 NeuroSet patients).
+- Values in uV (release README). The retained NeuroSet rows are stored as float32 in the release and written exactly (`code/conversion_report.json` lists SHA-256 checksums for the 59 NeuroSet `.npz` files of the release; like this deposit, the conversion code in `code/` covers only the 36 NeuroSet patients).
 - `participants.tsv` carries sex, age and disease duration for the 36 NeuroSet subjects. The 86-patient AlphaMap cohort from Zenodo v2.0.0 was removed in v1.0.3 (see `CHANGES`).
 
 ## Ethics

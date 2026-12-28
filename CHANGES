@@ -1,4 +1,5 @@
 1.0.12	2026-12-25
+	- README: corrected the note on code/; the conversion code and the checksum list cover only the 36 NeuroSet patients (59 files), not the full release.
 	- EthicsApprovals and the README Ethics section quote the approval and consent sentences of the ML-STIM paper (doi:10.1088/1741-2552/adf579); removed stale README sections; described participant_id.
 
 1.0.11	2026-12-25
