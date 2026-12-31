@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping",
-  "description": "This dataset provides intraoperative microelectrode recordings (MERs) from the subthalamic nucleus (STN) of 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired at 20 kHz with a 200 Hz high-pass filter. Each recording is annotated with electrode depth relative to the estimated target and a class label (inside or outside the STN), supporting machine-learning approaches to STN mapping. The data are a BIDS iEEG conversion of the ML-STIM Zenodo release.",
-  "methods_description": "MERs were recorded intraoperatively during DBS surgery with the NeuroStar (NeuroSet) system at 20 kHz with a 200 Hz high-pass filter. Signals are expressed in microvolts. Recordings from each hemisphere are concatenated per run, trimmed to their stated lengths, and annotated with depth and STN class in events.tsv.",
+  "description": "This dataset provides intraoperative subthalamic nucleus (STN) microelectrode recordings (MERs) from 36 patients with Parkinson's disease undergoing deep brain stimulation surgery. Recordings were acquired with the NeuroSet system at 20 kHz and are organized per hemisphere, with electrode depth relative to the estimated target and expert class labels (inside or outside the STN). The data support machine-learning approaches to intraoperative STN mapping and localization.",
+  "methods_description": "MERs were recorded intraoperatively with the NeuroSet (NeuroStar) system at 20 kHz with a 200 Hz high-pass filter, in patients undergoing DBS surgery. Recordings from each hemisphere were concatenated in release order and trimmed to their stated lengths. Signals are stored in microvolts as BrainVision float32, with per-recording depth and class given in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -125,5 +125,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "636768dab0b3086793971602c64b061cd19b8bfee2f73d68881b515c4018bad7"
+  "source_hash": "bf770e31c04f7c278ca71dda343ca0ce1f8c0b222117446c1609c386c2f35942"
 }
