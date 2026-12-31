@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000604-blue)](https://doi.org/10.82901/nemar.nm000604)
+
 # ML-STIM: Machine Learning for SubThalamic nucleus Intraoperative Mapping
 
 ## What this dataset is
