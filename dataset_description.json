@@ -32,5 +32,6 @@
   "EthicsApprovals": [
     "This study received approval from the Ethics Committee of A.O.U. Città della Salute e della Scienza di Torino—A.O. Ordine Mauriziano—A.S.L. ‘Città di Torino’ (Approval No. 0092029, granted on 11 September 2018). In accordance with the Declaration of Helsinki, all participants provided written informed consent for the experimental procedure. (Sciscenti et al. 2025, Journal of Neural Engineering, doi:10.1088/1741-2552/adf579)"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.12",
+  "DatasetDOI": "10.82901/nemar.nm000604"
 }
